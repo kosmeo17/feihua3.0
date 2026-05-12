@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>摸鱼废话生成器</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>摸鱼废话生成器</h1>
+        <p class="subtitle">用最专业的语气，说最安全的废话。</p>
+      </header>
+
+      <section class="controls">
+        <label for="topic">主题关键词</label>
+        <input id="topic" type="text" placeholder="例如：项目复盘、跨部门协同、年度规划" />
+
+        <label for="length">输出段落数</label>
+        <select id="length">
+          <option value="1">1 段（短）</option>
+          <option value="2" selected>2 段（中）</option>
+          <option value="3">3 段（长）</option>
+        </select>
+
+        <div class="button-row">
+          <button id="generateBtn">生成废话</button>
+          <button id="copyBtn" class="ghost">复制</button>
+          <button id="fakeBtn" class="warn">老板来了</button>
+        </div>
+      </section>
+
+      <section class="output">
+        <h2>输出结果</h2>
+        <div id="result" class="result-box">点击“生成废话”开始摸鱼。</div>
+      </section>
+    </main>
+
+    <div id="bossMask" class="boss-mask hidden" aria-hidden="true">
+      <div class="boss-panel">
+        <h3>正在处理工作事项</h3>
+        <p>当前正在梳理排期、风险项与交付节点。</p>
+        <button id="backBtn">返回工作页面</button>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
